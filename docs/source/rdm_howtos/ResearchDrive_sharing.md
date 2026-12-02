@@ -69,13 +69,47 @@ or delete any files in it.
 ## Share with a group of users
 
 If you want to share a folder with a group of users — all of your lab members, or a specific
-subgroup — create a **Team** in the "Contacts" card, then share the folder with that team. You
+subgroup — create a **Team** in the **Contacts** app, then share the folder with that team. You
 then only manage the team membership, and sharing updates automatically: when you add a new member
 to the team, they immediately have access to everything shared with it.
 
+1. Open the app menu (the grid of dots next to the logo, top left) and click **Contacts**.
+2. Click **+** next to **Teams** in the left panel and give the team a name.
+3. In the team page, click **Add** next to **Members** to add people.
+
 ```{image} ../_static/images/nextcloud_share_6.png
-:alt: Create a team in contacts
-:width: 40em
+:alt: Open Contacts from the app menu, create a team, and add members
+:width: 48em
+```
+
+## Cannot share with others?
+
+If a folder was shared with you and you cannot share it on with anyone else, the person who
+shared it with you did not give you the **Share** permission. You cannot fix this yourself: ask
+the owner of the folder (or whoever shared it with you) to turn it on.
+
+For the owner:
+
+- Go to the **Files** tab, locate the folder, and click the **"Shared"** button to open the
+  **Sharing** tab.
+- Under **Internal shares**, click the "..." (three dots) next to the person or team that cannot
+  share, to open the share settings.
+- Click **Advanced settings**, tick **Custom permissions** (1), make sure **Share** is ticked (2),
+  and click **Update share** (3).
+
+```{image} ../_static/images/nextcloud_share_permission.png
+:alt: Custom permissions with the Share permission ticked
+:width: 15em
+```
+
+The line under **Custom permissions** at the top of the share settings lists what the share
+currently allows (for example "Read, create, edit, share, delete"). If `share` is not in that
+list, the recipient cannot share the folder further.
+
+```{note}
+With the Share permission, the recipient can pass access on to anyone they like. Only give it to
+people you trust to manage access to that folder, such as a lab manager or the person responsible
+for a sub-project.
 ```
 
 ## Name shared folders clearly

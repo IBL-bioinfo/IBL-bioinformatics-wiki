@@ -58,7 +58,10 @@ Example:
 
 ![Example of project folder name](../_static/images/nextcloud_different_name_example.png)
 
-Note in this example, `NIOO_4` is actually showing information for `IBL_G_Van_Wezel` folder.
+In this example, the project folder listed as `IBL_LAB_ALPHA` in **Dashboard** →
+**Projectmappen** (Project folders) shows up as `ALPHA` in **Files**, and `COLLAB_1` to `COLLAB_4`
+show up as `C1` to `C4`. Match them by size when in doubt (keeping in mind that
+[the two pages count sizes differently](./ResearchDrive.md#different-sizes-in-dashboard-and-files)).
 
 You can rename a project folder in the **Files** tab, but the Dashboard name will not change (it
 reflects the owner's original name). If renaming is necessary, include an abbreviation of the
@@ -93,7 +96,14 @@ according to your needs.
 Steps:
 
 - Log in to [Research Drive](https://universiteitleiden.data.surf.nl)
-- Go to the dashboard (top-left icon row, second icon from right)
+- Open the **Dashboard**: click the app menu (the grid of dots next to the logo, top left), then
+  **Dashboard**. The **Contacts** app, used for [teams](./ResearchDrive_sharing.md#share-with-a-group-of-users),
+  is in the same menu.
+
+  ```{image} ../_static/images/nextcloud_apps_menu.png
+  :alt: The app menu with the Dashboard and Contacts apps
+  :width: 16em
+  ```
 
 ::: {admonition} First-time login
 The first time you log in, you may be asked to log in more than once, and your project folder may
@@ -101,8 +111,25 @@ not be there yet. This is normal. Wait a few minutes and reload the page — you
 being set up.
 :::
 
-- Go to "Dashboard" → "User accounts" and invite all users, both staff and students, using their
-  university email address (for example the @biology mail for employees).
+- The Dashboard opens on an **Overzicht** (Overview) page. From the left panel, go to
+  **Projectmappen** (Project folders) to check your project folders, or to **Gebruikersaccounts**
+  (User accounts) to invite people. If the Dashboard opens in Dutch, switch to English with **EN**
+  at the bottom left; this page uses the Dutch labels with the English ones in brackets.
+
+  ```{image} ../_static/images/nextcloud_dashboard_overview.png
+  :alt: Dashboard overview page with the Projectmappen and Gebruikersaccounts entries
+  :width: 32em
+  ```
+
+- Go to **Gebruikersaccounts** (User accounts), click **Uitnodigen** (Invite), fill in the name and
+  e-mail address, and click **Uitnodigen** in the dialog. Invite all users, both staff and
+  students, using their university email address (for example the @biology mail for employees).
+
+  ```{image} ../_static/images/nextcloud_dashboard_invite.png
+  :alt: Invite a user from the Gebruikersaccounts page
+  :width: 32em
+  ```
+
   - For students without a university email address, you can use their personal email address, but
     make sure to inform them to check their inbox and confirm the invitation.
   - For external collaborators, invite them using their external email address. They must first
@@ -110,7 +137,7 @@ being set up.
     institute (if present in the system), before they can log in.
   - Once the first several staff finish setting up, they can invite the rest of the staff and
     students.
-- Go to the **Files** tab (top left), and go into your **project folder**
+- Go back to **Files** (app menu → **Files**), and go into your **project folder**
 - Create a folder for everyone in this project
 - Tell your users to install the Nextcloud desktop client from the Company Portal (Windows 11) or
   Managed Software Centre (macOS) and log in with their ULCN account — see
