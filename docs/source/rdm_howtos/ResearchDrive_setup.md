@@ -123,9 +123,22 @@ Older guides (including earlier versions of this page) told you to pick a separa
   :width: 30em
   ```
 
-- Sync should start after you click **Done**; you can see <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in your system tray located on the bottom right (Windows) or top right (macOS). Expand the system tray if needed.
+- Sync should start after you click **Done**; you can see <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in your system tray located on the bottom right (Windows) or top right (macOS). Expand the system tray if needed.
+  The icon changes with the sync state:
+
+  | State | Windows | macOS |
+  | ----- | :-----: | :---: |
+  | Up to date | <img alt="up to date, Windows" src="../_static/images/nextcloud_state_ok_windows.svg" width="28"> | <img alt="up to date, macOS" src="../_static/images/nextcloud_state_ok_macos.svg" width="32"> |
+  | Syncing | <img alt="syncing, Windows" src="../_static/images/nextcloud_state_sync_windows.svg" width="28"> | <img alt="syncing, macOS" src="../_static/images/nextcloud_state_sync_macos.svg" width="32"> |
+  | Warning: sync finished, but some files were not synced | <img alt="warning, Windows" src="../_static/images/nextcloud_state_warning_windows.svg" width="28"> | <img alt="warning, macOS" src="../_static/images/nextcloud_state_warning_macos.svg" width="32"> |
+  | Error: sync failed | <img alt="error, Windows" src="../_static/images/nextcloud_state_error_windows.svg" width="28"> | <img alt="error, macOS" src="../_static/images/nextcloud_state_error_macos.svg" width="32"> |
+
+  On macOS the icon is white or black, depending on the colour of your menu bar. For a warning or
+  an error, left-click the icon to see which files are affected and why; see also
+  [Common issues and troubleshooting](./ResearchDrive_troubleshooting.md). Icons: Nextcloud desktop
+  client.
 - Check your settings:
-  - Click the Nextcloud icon <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray (left-click or right-click both work), then
+  - Click the Nextcloud icon <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray (left-click or right-click both work), then
     click **Settings**.
 
     ```{image} ../_static/images/nextcloud_systemtray.png
@@ -170,7 +183,7 @@ If you already use the Nextcloud desktop client for another account, for example
 you do not need a second installation. One Nextcloud client can sync several accounts at the same
 time, so you can add Research Drive next to SURFdrive, or SURFdrive next to Research Drive.
 
-- Left-click the Nextcloud icon <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray and click **Add account**.
+- Left-click the Nextcloud icon <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray and click **Add account**.
 
   ```{image} ../_static/images/nextcloud_add_account.png
   :alt: Add account in the left-click menu of the Nextcloud tray icon
