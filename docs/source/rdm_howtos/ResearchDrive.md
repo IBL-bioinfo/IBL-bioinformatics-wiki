@@ -101,11 +101,13 @@ with you*, not counting as your own space.
 
 ![You will always see 0B of 0B used](../_static/images/nextcloud_zero_of_zero_used.png)
 
-But you do see your `Usage` and `Quotum` on your "Dashboard" → "Project folders" page. You may see
-the message "You do not have sufficient permissions to create ...". This is normal as well: project
-folders can only be created by ISSC upon request.
+But you do see the usage and quota of each project folder in the **Dashboard**: open the app menu
+(the grid of dots next to the logo, top left) → **Dashboard** → **Projectmappen** (Project folders),
+in the columns **Verbruik** (Usage) and **Quotum**. You may see the message "Je hebt niet voldoende
+rechten om projectmappen aan te maken" ("You do not have sufficient permissions to create project
+folders"). This is normal as well: project folders can only be created by ISSC upon request.
 
-![You do not have sufficient permissions to create ...](../_static/images/nextcloud_you_have_no_permission.png)
+![You do not have sufficient permissions to create project folders](../_static/images/nextcloud_you_have_no_permission.png)
 :::
 
 ### Different sizes in Dashboard and Files
@@ -114,15 +116,17 @@ Confusion will arise when checking your storage usage.
 
 - In **"Files"** page, Research Drive uses binary prefixes, **although it is showing TB/GB, but it actually show numbers in TiB and GiB**.
   - 1 TiB = 2<sup>40</sup> bytes = 1024 GiB; 1 GiB = 2<sup>30</sup> bytes = 1024 MiB.
-- In **"Dashboard"** page, it uses decimal prefixes
+- In **"Dashboard"** → **"Projectmappen"** page, it uses decimal prefixes
   - 1 TB = 10<sup>12</sup> bytes = 1000 GB; 1 GB = 10<sup>9</sup> bytes = 1000 MB.
 - 1 TB (decimal, "Dashboard") is approximately 0.91 TiB (binary, "Files"), 2 TB = approximately 1.82 TiB.
 - 1 GB (decimal, "Dashboard") is approximately 0.93 GiB (binary, "Files"), 500 GB = approximately 465.66 GiB.
 
 ![size confusion Files and Dashboard page](../_static/images/nextcloud_space_calculation_example.png)
 
-In this example, 1.16 TB in the "Dashboard" table is actually 1.06 TiB, which rounds up to 1.1 TB
-in "Files" page. 588.53 GB in "Dashboard" is actually 548.1 GiB.
+In this example, 2.28 TB in the "Dashboard" table is actually 2.07 TiB, which rounds up to 2.1 TB
+in "Files" page. 983.71 GB in "Dashboard" is actually 916.2 GiB. (The folder names also differ
+between the two pages — see
+[Project folder name may not be consistent](./ResearchDrive_admin.md#apply-for-a-project-folder).)
 
 **Quota is calculated using decimal prefixes.** So the "Dashboard" page is more accurate for
 checking your quota, while the "Files" page is more accurate for checking the actual size of your

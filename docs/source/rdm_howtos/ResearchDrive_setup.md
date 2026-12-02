@@ -83,64 +83,85 @@ Older guides (including earlier versions of this page) told you to pick a separa
 ## Set up Nextcloud desktop client and sync with Research Drive
 
 - [Install the Nextcloud application](#install-nextcloud-desktop-client)
-- Open Nextcloud once installed and click **Log in**  
-
-  ```{image} ../_static/images/nextcloud_login_login.png
-  :alt: login
-  :width: 30em
-  ```
-
-- Enter the following URL and click **Next**  
+- Open Nextcloud once installed. In the **Log in to Nextcloud** window, enter the following
+  server address (1) and click **Log in** (2)
 
   ```
   https://universiteitleiden.data.surf.nl
   ```
 
   ```{image} ../_static/images/nextcloud_login_URL.png
-  :alt: Enter URL
+  :alt: Enter the server address and click Log in
   :width: 30em
   ```
 
-- **Log in** with your ULCN account in the pop-up browser window
-- **Grant access** when asked, then close the browser page  
+- A browser page **Connect to your account** opens. Click **Log in** (1) and log in with your
+  ULCN account.
+- On the **Account access** page, check that it shows your own account and click **Grant access**
+  (2). When you see **Account connected**, close the browser page and go back to the Nextcloud
+  window.
 
   ```{image} ../_static/images/nextcloud_login_grantaccess.png
-  :alt: Login and grant access
-  :width: 30em
+  :alt: Log in, grant access, and the account connected page
+  :width: 36em
   ```
 
-- Choose a folder to store the data; it **must be a *new* or *empty* folder**. **Please make sure to select a folder that is *not synced* by iCloud, OneDrive, or other services**. MacOS users should also avoid using the default "Documents" folder, which is often synced with iCloud and can cause issues. We recommend creating a new folder named "RD" (or similar) directly under your user directory (for example, `C:\Users\<name>\RD` on Windows or `/Users/<name>/RD` on macOS) to ensure it is not affected by other sync services and to minimize path length issues.
-  - **MacOS users:**
-    - You do not need to choose any file or folder to sync, the virtual file system will create a virtual drive for you, and you can access the data via the Finder. You can also choose to sync to a local folder if you prefer, but it is not required.
-    - You will *not* see "User virtual files ..." option.
+- Keep **Virtual files** selected (1). Under **Local sync folder**, click **Choose** (2), create a
+  new folder named `RD` directly in your home directory (`C:\Users\<name>\RD` on Windows,
+  `/Users/<name>/RD` on macOS), and select it. Then click **Done** (3).
+  - The sync folder **must be a *new* or *empty* folder**, and it **must not be synced by
+    iCloud, OneDrive, or other services**. Do not use the default suggestion if it points to such a
+    location; macOS users should also avoid the "Documents" folder, which is often synced with
+    iCloud. A short path directly under your home directory also
+    [avoids path length problems](./ResearchDrive_troubleshooting.md#windows-long-path-compatibility-issue).
+  - **MacOS users:** you do not need to choose any file or folder to sync, the virtual file system
+    will create a virtual drive for you, and you can access the data via the Finder.
   - See {ref}`Virtual files and "Choose what to sync" are mutually exclusive <choose-what-to-sync-are-mutually-exclusive>`
 
   ```{image} ../_static/images/nextcloud_login_chooselocation.png
-  :alt: Choose sync location
+  :alt: Keep Virtual files, choose the RD folder as local sync folder, and click Done
   :width: 30em
   ```
 
-- Click **Connect**. Sync should start; you can see <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in your system tray located on the bottom right (Windows) or top right (macOS). Expand the system tray if needed.
+- Sync should start after you click **Done**; you can see <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in your system tray located on the bottom right (Windows) or top right (macOS). Expand the system tray if needed.
+  The icon changes with the sync state:
+
+  | State | Windows | macOS |
+  | ----- | :-----: | :---: |
+  | Up to date | <img alt="up to date, Windows" src="../_static/images/nextcloud_state_ok_windows.svg" width="28"> | <img alt="up to date, macOS" src="../_static/images/nextcloud_state_ok_macos.svg" width="32"> |
+  | Syncing | <img alt="syncing, Windows" src="../_static/images/nextcloud_state_sync_windows.svg" width="28"> | <img alt="syncing, macOS" src="../_static/images/nextcloud_state_sync_macos.svg" width="32"> |
+  | Warning: sync finished, but some files were not synced | <img alt="warning, Windows" src="../_static/images/nextcloud_state_warning_windows.svg" width="28"> | <img alt="warning, macOS" src="../_static/images/nextcloud_state_warning_macos.svg" width="32"> |
+  | Error: sync failed | <img alt="error, Windows" src="../_static/images/nextcloud_state_error_windows.svg" width="28"> | <img alt="error, macOS" src="../_static/images/nextcloud_state_error_macos.svg" width="32"> |
+
+  On macOS the icon is white or black, depending on the colour of your menu bar. For a warning or
+  an error, left-click the icon to see which files are affected and why; see also
+  [Common issues and troubleshooting](./ResearchDrive_troubleshooting.md). Icons: Nextcloud desktop
+  client.
 - Check your settings:
-  - Right-click the Nextcloud icon <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray, then left-click "Settings"  
+  - Click the Nextcloud icon <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray (left-click or right-click both work), then
+    click **Settings**.
 
     ```{image} ../_static/images/nextcloud_systemtray.png
-    :alt: NextCloud Settings
+    :alt: Settings in the left-click and right-click menus of the Nextcloud tray icon
+    :width: 36em
     ```
 
-  - Virtual files **enabled**  
+  - Check that virtual files are **enabled**. The settings window looks the same on Windows and
+    macOS.
+    - Under **Classic sync**, the folder line says **Synchronizing virtual files in local
+      folder** (1), and there are no tick boxes in front of the project folders.
+    - Click the "..." (three dots) button on the right (2). If the menu shows **Disable virtual
+      file support ...** (3), virtual files are on: **do not click it**, just close the menu.
+    - If the menu shows **Enable virtual file support ...** instead, click it once.
 
     ```{image} ../_static/images/nextcloud_login_checkvertualfileenabled.png
-    :alt: Virtual files enabled in Windows 11
+    :alt: Virtual files enabled in the Nextcloud settings window
     :width: 45em
     ```
 
-- For macOS users, "Virtual files" should be enabled by default. If it is missing, you are running an outdated client: uninstall it and [install the current macOS 13+ client](#select-virtual-files-version). For University laptop users, please contact the ISSC helpdesk to request an update instead.
-
-  ```{image} ../_static/images/nextcloud_enable_virtual_files_macos.jpg
-  :alt: Virtual files enabled in macOS
-  :width: 30em
-  ```
+- For macOS users, if you cannot find virtual files at all, you are running an outdated client:
+  uninstall it and [install the current macOS 13+ client](#select-virtual-files-version). For
+  University laptop users, please contact the ISSC helpdesk to request an update instead.
 
 - You can access the data via the file browser (Explorer on Windows, Finder on macOS). You should see the cloud icon on the project folder, that icon will change depending on whether the files are cloud-only or downloaded.
 
@@ -151,10 +172,40 @@ Older guides (including earlier versions of this page) told you to pick a separa
 
 ::: {admonition} Sharing with a whole group
 If you want to share a folder with all of your lab members or a specific subgroup, create a
-**Team** in the "Contacts" page (top bar) and share with the team instead of with individual
-users — new team members then get access automatically. See
+**Team** in the **Contacts** app (in the app menu, the grid of dots at the top left) and share
+with the team instead of with individual users — new team members then get access automatically. See
 [Share with a group of users](./ResearchDrive_sharing.md#share-with-a-group-of-users).
 :::
+
+## Add another account
+
+If you already use the Nextcloud desktop client for another account, for example **SURFdrive**,
+you do not need a second installation. One Nextcloud client can sync several accounts at the same
+time, so you can add Research Drive next to SURFdrive, or SURFdrive next to Research Drive.
+
+- Left-click the Nextcloud icon <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray and click **Add account**.
+
+  ```{image} ../_static/images/nextcloud_add_account.png
+  :alt: Add account in the left-click menu of the Nextcloud tray icon
+  :width: 18em
+  ```
+
+- The **Log in to Nextcloud** window opens. From here, follow the same steps as for a first
+  login in [Set up Nextcloud desktop client and sync with Research Drive](#set-up-nextcloud-desktop-client-and-sync-with-research-drive),
+  using the server address of the account you are adding:
+
+  | Account        | Server address                            |
+  | -------------- | ----------------------------------------- |
+  | Research Drive | `https://universiteitleiden.data.surf.nl` |
+  | SURFdrive      | `https://surfdrive.surf.nl`               |
+
+- Give each account its **own, new, empty local sync folder**, for example `RD` for Research Drive
+  and `SURFdrive` for SURFdrive, both directly in your home directory. Never put one account's
+  sync folder inside another account's sync folder.
+
+Each account then shows up as its own line in the tray menu and in the **Settings** window, where
+you can [check that virtual files are enabled](#set-up-nextcloud-desktop-client-and-sync-with-research-drive)
+for each of them separately.
 
 ## Next steps
 
