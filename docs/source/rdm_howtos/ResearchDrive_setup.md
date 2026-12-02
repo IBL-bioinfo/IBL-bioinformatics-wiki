@@ -164,6 +164,36 @@ with the team instead of with individual users — new team members then get acc
 [Share with a group of users](./ResearchDrive_sharing.md#share-with-a-group-of-users).
 :::
 
+## Add another account
+
+If you already use the Nextcloud desktop client for another account, for example **SURFdrive**,
+you do not need a second installation. One Nextcloud client can sync several accounts at the same
+time, so you can add Research Drive next to SURFdrive, or SURFdrive next to Research Drive.
+
+- Left-click the Nextcloud icon <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray and click **Add account**.
+
+  ```{image} ../_static/images/nextcloud_add_account.png
+  :alt: Add account in the left-click menu of the Nextcloud tray icon
+  :width: 18em
+  ```
+
+- The **Log in to Nextcloud** window opens. From here, follow the same steps as for a first
+  login in [Set up Nextcloud desktop client and sync with Research Drive](#set-up-nextcloud-desktop-client-and-sync-with-research-drive),
+  using the server address of the account you are adding:
+
+  | Account        | Server address                            |
+  | -------------- | ----------------------------------------- |
+  | Research Drive | `https://universiteitleiden.data.surf.nl` |
+  | SURFdrive      | `https://surfdrive.surf.nl`               |
+
+- Give each account its **own, new, empty local sync folder**, for example `RD` for Research Drive
+  and `SURFdrive` for SURFdrive, both directly in your home directory. Never put one account's
+  sync folder inside another account's sync folder.
+
+Each account then shows up as its own line in the tray menu and in the **Settings** window, where
+you can [check that virtual files are enabled](#set-up-nextcloud-desktop-client-and-sync-with-research-drive)
+for each of them separately.
+
 ## Next steps
 
 - Moving a large amount of data? Start at
