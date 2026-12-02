@@ -121,9 +121,10 @@ being set up.
   :width: 32em
   ```
 
-- Go to **Gebruikersaccounts** (User accounts), click **Uitnodigen** (Invite), fill in the name and
-  e-mail address, and click **Uitnodigen** in the dialog. Invite all users, both staff and
-  students, using their university email address (for example the @biology mail for employees).
+- Go to **Gebruikersaccounts** (User accounts) (1) and click **Uitnodigen** (Invite) (2). In the
+  dialog, fill in the full name and e-mail address (3), and click **Uitnodigen** (4). Invite all
+  users, both staff and students, using their university email address (for example the @biology
+  mail for employees).
 
   ```{image} ../_static/images/nextcloud_dashboard_invite.png
   :alt: Invite a user from the Gebruikersaccounts page
