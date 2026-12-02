@@ -125,25 +125,30 @@ Older guides (including earlier versions of this page) told you to pick a separa
 
 - Sync should start after you click **Done**; you can see <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in your system tray located on the bottom right (Windows) or top right (macOS). Expand the system tray if needed.
 - Check your settings:
-  - Right-click the Nextcloud icon <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray, then left-click "Settings"  
+  - Click the Nextcloud icon <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray (left-click or right-click both work), then
+    click **Settings**.
 
     ```{image} ../_static/images/nextcloud_systemtray.png
-    :alt: NextCloud Settings
+    :alt: Settings in the left-click and right-click menus of the Nextcloud tray icon
+    :width: 36em
     ```
 
-  - Virtual files **enabled**  
+  - Check that virtual files are **enabled**. The settings window looks the same on Windows and
+    macOS.
+    - Under **Classic sync**, the folder line says **Synchronizing virtual files in local
+      folder** (1), and there are no tick boxes in front of the project folders.
+    - Click the "..." (three dots) button on the right (2). If the menu shows **Disable virtual
+      file support ...** (3), virtual files are on: **do not click it**, just close the menu.
+    - If the menu shows **Enable virtual file support ...** instead, click it once.
 
     ```{image} ../_static/images/nextcloud_login_checkvertualfileenabled.png
-    :alt: Virtual files enabled in Windows 11
+    :alt: Virtual files enabled in the Nextcloud settings window
     :width: 45em
     ```
 
-- For macOS users, "Virtual files" should be enabled by default. If it is missing, you are running an outdated client: uninstall it and [install the current macOS 13+ client](#select-virtual-files-version). For University laptop users, please contact the ISSC helpdesk to request an update instead.
-
-  ```{image} ../_static/images/nextcloud_enable_virtual_files_macos.jpg
-  :alt: Virtual files enabled in macOS
-  :width: 30em
-  ```
+- For macOS users, if you cannot find virtual files at all, you are running an outdated client:
+  uninstall it and [install the current macOS 13+ client](#select-virtual-files-version). For
+  University laptop users, please contact the ISSC helpdesk to request an update instead.
 
 - You can access the data via the file browser (Explorer on Windows, Finder on macOS). You should see the cloud icon on the project folder, that icon will change depending on whether the files are cloud-only or downloaded.
 
