@@ -83,44 +83,47 @@ Older guides (including earlier versions of this page) told you to pick a separa
 ## Set up Nextcloud desktop client and sync with Research Drive
 
 - [Install the Nextcloud application](#install-nextcloud-desktop-client)
-- Open Nextcloud once installed and click **Log in**  
-
-  ```{image} ../_static/images/nextcloud_login_login.png
-  :alt: login
-  :width: 30em
-  ```
-
-- Enter the following URL and click **Next**  
+- Open Nextcloud once installed. In the **Log in to Nextcloud** window, enter the following
+  server address (1) and click **Log in** (2)
 
   ```
   https://universiteitleiden.data.surf.nl
   ```
 
   ```{image} ../_static/images/nextcloud_login_URL.png
-  :alt: Enter URL
+  :alt: Enter the server address and click Log in
   :width: 30em
   ```
 
-- **Log in** with your ULCN account in the pop-up browser window
-- **Grant access** when asked, then close the browser page  
+- A browser page **Connect to your account** opens. Click **Log in** (1) and log in with your
+  ULCN account.
+- On the **Account access** page, check that it shows your own account and click **Grant access**
+  (2). When you see **Account connected**, close the browser page and go back to the Nextcloud
+  window.
 
   ```{image} ../_static/images/nextcloud_login_grantaccess.png
-  :alt: Login and grant access
-  :width: 30em
+  :alt: Log in, grant access, and the account connected page
+  :width: 36em
   ```
 
-- Choose a folder to store the data; it **must be a *new* or *empty* folder**. **Please make sure to select a folder that is *not synced* by iCloud, OneDrive, or other services**. MacOS users should also avoid using the default "Documents" folder, which is often synced with iCloud and can cause issues. We recommend creating a new folder named "RD" (or similar) directly under your user directory (for example, `C:\Users\<name>\RD` on Windows or `/Users/<name>/RD` on macOS) to ensure it is not affected by other sync services and to minimize path length issues.
-  - **MacOS users:**
-    - You do not need to choose any file or folder to sync, the virtual file system will create a virtual drive for you, and you can access the data via the Finder. You can also choose to sync to a local folder if you prefer, but it is not required.
-    - You will *not* see "User virtual files ..." option.
+- Keep **Virtual files** selected (1). Under **Local sync folder**, click **Choose** (2), create a
+  new folder named `RD` directly in your home directory (`C:\Users\<name>\RD` on Windows,
+  `/Users/<name>/RD` on macOS), and select it. Then click **Done** (3).
+  - The sync folder **must be a *new* or *empty* folder**, and it **must not be synced by
+    iCloud, OneDrive, or other services**. Do not use the default suggestion if it points to such a
+    location; macOS users should also avoid the "Documents" folder, which is often synced with
+    iCloud. A short path directly under your home directory also
+    [avoids path length problems](./ResearchDrive_troubleshooting.md#windows-long-path-compatibility-issue).
+  - **MacOS users:** you do not need to choose any file or folder to sync, the virtual file system
+    will create a virtual drive for you, and you can access the data via the Finder.
   - See {ref}`Virtual files and "Choose what to sync" are mutually exclusive <choose-what-to-sync-are-mutually-exclusive>`
 
   ```{image} ../_static/images/nextcloud_login_chooselocation.png
-  :alt: Choose sync location
+  :alt: Keep Virtual files, choose the RD folder as local sync folder, and click Done
   :width: 30em
   ```
 
-- Click **Connect**. Sync should start; you can see <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in your system tray located on the bottom right (Windows) or top right (macOS). Expand the system tray if needed.
+- Sync should start after you click **Done**; you can see <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in your system tray located on the bottom right (Windows) or top right (macOS). Expand the system tray if needed.
 - Check your settings:
   - Right-click the Nextcloud icon <span><img alt="new windows systemtray icon" src="../_static/images/nextcloud_icon_new.png" width="24"></span> or <span><img alt="windows systemtray icon" src="../_static/images/nextcloud_icon.png" width="24"></span> or <span><img alt="macos icon" src="../_static/images/nextcloud_icon_macos.jpg" width="24"></span> in the system tray, then left-click "Settings"  
 
