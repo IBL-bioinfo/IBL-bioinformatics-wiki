@@ -138,6 +138,13 @@ being set up.
     institute (if present in the system), before they can log in.
   - Once the first several staff finish setting up, they can invite the rest of the staff and
     students.
+
+  ::: {important}
+  You can only share files and folders with a user **after** they have accepted the invitation and
+  created their account (logged in to Research Drive at least once). Until then, they will not show
+  up when you search for them in the **Sharing** tab. Ask them to accept the invitation first.
+  :::
+
 - Go back to **Files** (app menu → **Files**), and go into your **project folder**
 - Create a folder for everyone in this project
 - Tell your users to install the Nextcloud desktop client from the Company Portal (Windows 11) or
