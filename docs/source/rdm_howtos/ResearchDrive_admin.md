@@ -45,6 +45,9 @@ PIs or lab managers; the PI or lab manager then invites the rest of the staff an
   - Choose **"No"** for DMP, and **always use a cost centre** number in the "SAP number:" field —
     ISSC has stopped DMP-based funding.
   - Mention the project folder name you want to create in the "Comment:" field
+  - Data covered by a licence or agreement that limits who may access it is a good reason for a
+    separate project folder — see
+    [Restricted or licensed data](./ResearchDrive_sharing.md#restricted-or-licensed-data).
 - Invite your lab manager if you do not want to manage the Research Drive yourself. Give your lab
   manager full access to all your project folders; the lab manager can then invite the rest of the
   staff and students and manage the major folder shares.

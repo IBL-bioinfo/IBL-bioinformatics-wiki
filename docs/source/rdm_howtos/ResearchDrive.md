@@ -58,7 +58,8 @@ Pick the one that matches what you are trying to do:
 - [Set up and run a project folder](./ResearchDrive_admin.md) — apply for a project folder, invite
   users, request more space.
 - [Share folders with others](./ResearchDrive_sharing.md) — share with individual users or a team,
-  and name shared folders so recipients understand what they are looking at.
+  limit restricted or licensed data to the people who need it for their research, and name shared
+  folders so recipients understand what they are looking at.
 
 ## Key concepts
 
@@ -143,3 +144,8 @@ it to their needs — see
 [Invite users and set up the folder structure](./ResearchDrive_admin.md#invite-users-and-set-up-the-folder-structure).
 
 ![Intended Research Drive folder structure showing a hierarchical hierarchy with root project folders containing year-based subfolders, which contain role-based folders (PI, Students, PostDoc, LabManager) for organizing research data by project, time period, and user responsibility](../_static/images/IBL_Research_Drive_Hierarchy.svg)
+
+The structure itself does not decide who can see what: that depends on how you share the folders,
+and everyone a folder is shared with also sees all of its subfolders. Put restricted or licensed
+data in a folder that is shared only with the people who need it — see
+[Restricted or licensed data](./ResearchDrive_sharing.md#restricted-or-licensed-data).
