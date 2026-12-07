@@ -140,6 +140,6 @@ files.
 
 Quick reference for the intended Research Drive folder structure. PIs and lab managers can adjust
 it to their needs — see
-[Invite users and set up the folder structure](./ResearchDrive_admin.md#invite-users-and-set-up-the-folder-structure).
+[Set up the folder structure](./ResearchDrive_admin.md#set-up-the-folder-structure).
 
 ![Intended Research Drive folder structure showing a hierarchical hierarchy with root project folders containing year-based subfolders, which contain role-based folders (PI, Students, PostDoc, LabManager) for organizing research data by project, time period, and user responsibility](../_static/images/IBL_Research_Drive_Hierarchy.svg)

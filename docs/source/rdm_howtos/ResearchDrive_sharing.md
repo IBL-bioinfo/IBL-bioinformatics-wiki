@@ -6,8 +6,10 @@ This page covers sharing a folder you already have edit access to: with one pers
 and how to name the shared folder so the people you share it with understand what they are looking
 at.
 
-You need a folder to share first. If you do not have a project folder yet, or have not invited your
-users, see [Set up and run a project folder](./ResearchDrive_admin.md).
+You need a folder to share first. If you do not have a project folder yet, see
+[Set up and run a project folder](./ResearchDrive_admin.md). The people you share with need a
+Research Drive account: if they do not have one yet,
+[invite them](./ResearchDrive_admin.md#invite-users).
 
 ```{contents}
 ---
@@ -17,8 +19,9 @@ depth: 3
 
 ## Set up share with users
 
-The user needs to have already accepted the invitation and be able to log in to the Research Drive
-web interface before you can share a folder with them. It is recommended to follow the
+The user needs to have [been invited](./ResearchDrive_admin.md#invite-users), accepted the
+invitation and logged in to the Research Drive web interface at least once before you can share a
+folder with them. It is recommended to follow the
 [intended folder structure](./ResearchDrive.md#intended-structure) and share the folders
 accordingly.
 
@@ -84,9 +87,14 @@ to the team, they immediately have access to everything shared with it.
 
 ## Cannot share with others?
 
-If a folder was shared with you and you cannot share it on with anyone else, the person who
-shared it with you did not give you the **Share** permission. You cannot fix this yourself: ask
-the owner of the folder (or whoever shared it with you) to turn it on.
+**The person does not show up when you search for them.** They do not have a Research Drive
+account yet, or have not accepted their invitation.
+[Invite them](./ResearchDrive_admin.md#invite-users), or ask them to accept the invitation and log
+in to Research Drive once. After that, they show up in the search.
+
+**You cannot share a folder that was shared with you.** The person who shared it with you did not
+give you the **Share** permission. You cannot fix this yourself: ask the owner of the folder (or
+whoever shared it with you) to turn it on.
 
 For the owner:
 
