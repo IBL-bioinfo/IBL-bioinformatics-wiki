@@ -72,17 +72,12 @@ original name, e.g. "New_name_0cnf_opn" (for "changed name from old project name
 identifiable. Also avoid [lengthy path problems](./ResearchDrive_troubleshooting.md#windows-long-path-compatibility-issue).
 :::
 
-## Invite users and set up the folder structure
+## Invite users
 
-After Research Drive has been activated, follow these steps to set up your project folder and
-invite users. This assumes you already have a project folder (if you are a PI) or have been
-invited to access at least one folder (if you are staff or student). If you do not have access to
-any project folder, please contact your PI or lab manager.
-
-PI or authorized lab manager have full control over the project folder: you decide how to organise
-the folder structure and who can access which folders. We recommend the
-[intended folder structure](./ResearchDrive.md#intended-structure), but you can adjust it
-according to your needs.
+People need a Research Drive account before you can share anything with them, and they get one
+only by invitation. This assumes you have an account yourself: you own a project folder (if you
+are a PI) or have been invited to at least one (if you are staff or student). If you do not have
+access to any project folder, please contact your PI or lab manager.
 
 **Anyone** with a Research Drive account can invite other users, including:
 
@@ -100,11 +95,10 @@ Steps:
 
 - Log in to [Research Drive](https://universiteitleiden.data.surf.nl)
 - Open the **Dashboard**: click the app menu (the grid of dots next to the logo, top left), then
-  **Dashboard**. The **Contacts** app, used for [teams](./ResearchDrive_sharing.md#share-with-a-group-of-users),
-  is in the same menu.
+  **Dashboard**.
 
   ```{image} ../_static/images/nextcloud_apps_menu.png
-  :alt: The app menu with the Dashboard and Contacts apps
+  :alt: The app menu button and the Dashboard app, highlighted
   :width: 16em
   ```
 
@@ -138,7 +132,8 @@ being set up.
     make sure to inform them to check their inbox and confirm the invitation.
   - For external collaborators, invite them using their external email address. They must first
     create their own [eduID](https://eduid.nl/home) account, or use the account from their
-    institute (if present in the system), before they can log in.
+    institute (if present in the system), before they can log in. **Before you share any data
+    with them**, check that your institute's rules and the project's DMP allow it.
   - Once the first several staff finish setting up, they can invite the rest of the staff and
     students.
 
@@ -148,10 +143,8 @@ being set up.
   up when you search for them in the **Sharing** tab. Ask them to accept the invitation first.
   :::
 
-- Go back to **Files** (app menu → **Files**), and go into your **project folder**
-- Create a folder for everyone in this project
-- Tell your users to install the Nextcloud desktop client from the Company Portal (Windows 11) or
-  Managed Software Centre (macOS) and log in with their ULCN account — see
+- Tell the people you invited to install the Nextcloud desktop client from the Company Portal
+  (Windows 11) or Managed Software Centre (macOS) and log in with their ULCN account — see
   [Install Nextcloud desktop client](./ResearchDrive_setup.md#install-nextcloud-desktop-client)
 
 ```{tip}
@@ -159,12 +152,24 @@ Users will see "0B of 0B used" and may report it as a problem. That is expected 
 {ref}`It is normal to have zero space <you-do-not-own-space>`.
 ```
 
+## Set up the folder structure
+
+The PI or an authorised lab manager has full control over the project folder: you decide how to
+organise the folder structure and who can access which folders. We recommend the
+[intended folder structure](./ResearchDrive.md#intended-structure), but you can adjust it
+according to your needs.
+
+- Go to **Files** (app menu → **Files**), and go into your **project folder**
+- Create a folder for everyone in this project
+- [Share each folder](#share-folders-with-others) with the people who need it
+
 ## Share folders with others
 
 The last step in setting up a project folder is sharing specific folders with the people who need
-them. That has its own page — see [Share folders with others](./ResearchDrive_sharing.md) for
-sharing with individual users, sharing with a team, and how to name shared folders so recipients
-understand what they are looking at.
+them. You can only share with people who have accepted their invitation, so
+[invite them](#invite-users) first. Sharing has its own page — see
+[Share folders with others](./ResearchDrive_sharing.md) for sharing with individual users, sharing
+with a team, and how to name shared folders so recipients understand what they are looking at.
 
 ## Expand storage space
 

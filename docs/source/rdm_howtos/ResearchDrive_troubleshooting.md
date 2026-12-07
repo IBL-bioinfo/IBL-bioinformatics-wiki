@@ -20,9 +20,9 @@ number of small files — and once stopped, you have to start over. Use the
 [`rclone`](./ResearchDrive_commandLine.md) instead;
 [Choose how to move your data](./ResearchDrive_transfer.md) explains which to pick.
 
-External users can use both of those too: invite them, then share the folder with "Allow download
-and sync" enabled (which is *not* the same as allowing "Edit"). See
-[Invite users and set up the folder structure](./ResearchDrive_admin.md#invite-users-and-set-up-the-folder-structure).
+External users can use both of those too: [invite them](./ResearchDrive_admin.md#invite-users),
+then [share the folder](./ResearchDrive_sharing.md#set-up-share-with-users) with "Allow download
+and sync" enabled (which is *not* the same as allowing "Edit").
 
 ## Sync taking forever
 
