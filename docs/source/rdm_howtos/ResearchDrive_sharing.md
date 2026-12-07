@@ -172,7 +172,8 @@ year or role folder, is visible to everyone who has that folder. Anyone added la
 4. **Analyse read-only data on IBL servers, not laptops.** View only does not stop people from
    downloading or syncing the files. Ask people with View only to copy the data to an IBL server
    with [`rclone`](./ResearchDrive_commandLine.md) and analyse it there instead of syncing it to
-   their own computer.
+   their own computer. If someone only needs to look at the data and not keep a copy, you can also
+   prohibit downloading: in the share's **Advanced settings**, untick **Allow download and sync**.
 5. **Consider the Share permission.** Give it only to group leaders and lab managers, who manage
    access to the folder. For everyone else, check that `share` is not in the list under
    **Custom permissions** (see [Cannot share with others?](#cannot-share-with-others)).
