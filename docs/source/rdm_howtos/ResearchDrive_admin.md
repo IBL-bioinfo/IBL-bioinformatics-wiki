@@ -129,7 +129,8 @@ being set up.
     make sure to inform them to check their inbox and confirm the invitation.
   - For external collaborators, invite them using their external email address. They must first
     create their own [eduID](https://eduid.nl/home) account, or use the account from their
-    institute (if present in the system), before they can log in.
+    institute (if present in the system), before they can log in. **Before you share any data
+    with them**, check that your institute's rules and the project's DMP allow it.
   - Once the first several staff finish setting up, they can invite the rest of the staff and
     students.
 
