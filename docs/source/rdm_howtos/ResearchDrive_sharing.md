@@ -3,8 +3,8 @@
 *By C.Du [@snail123815](https://github.com/snail123815) & Joost Willemse [@Karivtan](https://github.com/Karivtan)*
 
 This page covers sharing a folder you already have edit access to: with one person, with a team,
-and how to name the shared folder so the people you share it with understand what they are looking
-at.
+how to keep restricted or licensed data limited to the people who need it, and how to name the
+shared folder so the people you share it with understand what they are looking at.
 
 You need a folder to share first. If you do not have a project folder yet, see
 [Set up and run a project folder](./ResearchDrive_admin.md). The people you share with need a
@@ -119,6 +119,89 @@ With the Share permission, the recipient can pass access on to anyone they like.
 people you trust to manage access to that folder, such as a lab manager or the person responsible
 for a sub-project.
 ```
+
+## Restricted or licensed data
+
+::: {admonition} Minimise access to data for required research only
+:class: important
+If your DMP or risk assessment lists this mitigation, this section shows how to apply it on
+Research Drive:
+
+- **Who**: only the people who need the data for that research get access.
+- **What**: they get no more rights than their work needs, and only group leaders and lab
+  managers get the Share permission.
+- **How long**: access ends when the research, licence or agreement ends.
+
+The [steps below](#set-up-a-restricted-folder) put this into practice.
+:::
+
+Some data may only be seen by the people who work on it. Examples are third-party material you hold
+under a licence or a data transfer agreement (a publisher text corpus for text and data mining, an
+export from a commercial database, a collaborator's unpublished data) and anything your DMP marks
+as restricted.
+
+Third-party copyrights in a dataset must be respected, and data must be stored and shared securely
+([Leiden University Employer Copyright Regulations](https://www.organisatiegids.universiteitleiden.nl/en/regulations/general/employer-copyright-regulations),
+section 9). Copies made for text and data mining must be stored with an appropriate level of
+protection (Dutch Copyright Act, article 15n, inserted by
+[Stb. 2020, 558](https://zoek.officielebekendmakingen.nl/stb-2020-558.html)).
+
+::: {admonition} Be careful with the default setup
+:class: warning
+The [intended folder structure](./ResearchDrive.md#intended-structure) does not decide who can see
+what: that depends on how you share the folders. Access to a folder always includes **all of its
+subfolders**, so a restricted folder created inside a folder that is already shared, such as a
+year or role folder, is visible to everyone who has that folder. Anyone added later to a
+[team](#share-with-a-group-of-users) that the folder is shared with gets access too.
+:::
+
+### Set up a restricted folder
+
+1. **Give it its own folder** where no folder above it is shared more widely, for example directly
+   in the project folder rather than inside a shared year or role folder. Everyone who has the
+   whole project folder can still open it. If that is more people than the licence or agreement
+   allows, request a separate project folder (see
+   [Apply for a project folder](./ResearchDrive_admin.md#apply-for-a-project-folder)). Name the
+   folder so it says what it holds and that it is restricted, for example
+   `2026_PublisherX_TDM-corpus_RESTRICTED`.
+2. **Share it with named people only**: the individual users who work on this research. Do not share
+   it with a team.
+3. **Give each person the rights their work needs.** People who add or change the data get
+   **Allow editing**. People who only use the data, for example a licensed corpus they analyse, get
+   **View only**.
+4. **Analyse read-only data on IBL servers, not laptops.** View only does not stop people from
+   downloading or syncing the files. Ask people with View only to copy the data to an IBL server
+   with [`rclone`](./ResearchDrive_commandLine.md) and analyse it there instead of syncing it to
+   their own computer. If someone only needs to look at the data and not keep a copy, you can also
+   prohibit downloading: in the share's **Advanced settings**, untick **Allow download and sync**.
+5. **Consider the Share permission.** Give it only to group leaders and lab managers, who manage
+   access to the folder. For everyone else, check that `share` is not in the list under
+   **Custom permissions** (see [Cannot share with others?](#cannot-share-with-others)).
+6. **No public links.** Do not use **Create public link** under **External shares**: anyone with the
+   link gets in, without a Research Drive account.
+7. **External collaborators only if the agreement allows it.** Check the licence or agreement
+   before sharing with an external (eduID) account.
+8. **Set an end date.** When you add each person, open **Advanced settings**, tick
+   **Set expiration date** and choose the end date of the licence or the project.
+9. **Record and review who has access.** List the people in the DMP, review the list at project
+   milestones and when someone leaves, and remove shares that are no longer needed. At the end of the
+   project, delete or archive the data as the licence or agreement requires.
+
+```{tip}
+Shares on a folder above this one also give access. To see everyone who can reach the folder, open
+its **Sharing** tab: people and teams listed under **Internal shares** have a share on the folder
+itself, and clicking **Others with access** lists those who reach it through a folder above it.
+Only the owner and people with the Share permission see this list.
+```
+
+### When folder permissions are not enough
+
+Folder permissions control who can open the data, not what happens to copies afterwards. If the
+data are confidential, for example because of strict contract terms or because they contain
+personal data, Leiden University's
+[Research Drive guidance](https://pubappslu.atlassian.net/wiki/spaces/RD/pages/97222720/How+to+handle+sensitive+data)
+may require extra measures such as encrypting files before upload. Ask the faculty Data Steward or
+<ibl.rdm@biology.leidenuniv.nl> before uploading.
 
 ## Name shared folders clearly
 
