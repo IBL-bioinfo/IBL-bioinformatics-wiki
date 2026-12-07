@@ -48,9 +48,9 @@ PIs or lab managers; the PI or lab manager then invites the rest of the staff an
   - Data covered by a licence or agreement that limits who may access it is a good reason for a
     separate project folder — see
     [Restricted or licensed data](./ResearchDrive_sharing.md#restricted-or-licensed-data).
-- Invite your lab manager if you do not want to manage the Research Drive yourself. Give your lab
-  manager full access to all your project folders; the lab manager can then invite the rest of the
-  staff and students and manage the major folder shares.
+- [Invite your lab manager](#invite-users) if you do not want to manage the Research Drive
+  yourself. Give your lab manager full access to all your project folders; the lab manager can
+  then invite the rest of the staff and students and manage the major folder shares.
 
 For **PhD/PostDoc/Researcher (staff)/student**: once you receive the invitation, follow the link
 and confirm you can log in. Only after that can your PI or lab manager give you access to your
